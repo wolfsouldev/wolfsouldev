@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="590" height="210" viewBox="0 0 590 210">
+<defs>
+<clipPath id="cl"><rect x="1" y="1" width="588" height="208" rx="16"/></clipPath>
+<linearGradient id="bd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#22D3EE"/><stop offset=".5" stop-color="#A855F7"/><stop offset="1" stop-color="#EC4899"/></linearGradient>
+<linearGradient id="sc" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#22D3EE" stop-opacity="0"/><stop offset=".5" stop-color="#22D3EE" stop-opacity=".09"/><stop offset="1" stop-color="#22D3EE" stop-opacity="0"/></linearGradient>
+<radialGradient id="pl" cx="30%" cy="30%" r="80%"><stop offset="0" stop-color="#00ADD8"/><stop offset="1" stop-color="#05071A"/></radialGradient>
+</defs>
+<g clip-path="url(#cl)">
+<rect width="590" height="210" fill="#0B1023"/>
+<circle cx="577.6" cy="95.8" r="1.8" fill="#FFFFFF" opacity="0.7"><animate attributeName="opacity" values="0.32;1;0.32" dur="4.8s" begin="-5.5s" repeatCount="indefinite"/></circle>
+<circle cx="386.1" cy="96.8" r="0.9" fill="#FFFFFF" opacity="0.7"><animate attributeName="opacity" values="0.27;1;0.27" dur="4.0s" begin="-0.8s" repeatCount="indefinite"/></circle>
+<circle cx="574.0" cy="9.3" r="0.5" fill="#FFFFFF" opacity="0.7"><animate attributeName="opacity" values="0.32;1;0.32" dur="4.4s" begin="-1.8s" repeatCount="indefinite"/></circle>
+<circle cx="508.0" cy="122.0" r="1.8" fill="#A5F3FC" opacity="0.7"><animate attributeName="opacity" values="0.33;1;0.33" dur="2.9s" begin="-3.9s" repeatCount="indefinite"/></circle>
+<circle cx="364.4" cy="18.1" r="0.7" fill="#FFFFFF" opacity="0.7"><animate attributeName="opacity" values="0.24;1;0.24" dur="5.8s" begin="-3.7s" repeatCount="indefinite"/></circle>
+<circle cx="148.1" cy="59.1" r="0.7" fill="#F5D0FE" opacity="0.7"><animate attributeName="opacity" values="0.19;1;0.19" dur="4.1s" begin="-4.3s" repeatCount="indefinite"/></circle>
+<circle cx="284.1" cy="30.6" r="1.1" fill="#FFFFFF" opacity="0.7"><animate attributeName="opacity" values="0.20;1;0.20" dur="5.7s" begin="-2.9s" repeatCount="indefinite"/></circle>
+<circle cx="495.9" cy="138.2" r="0.5" fill="#FFFFFF" opacity="0.7"><animate attributeName="opacity" values="0.40;1;0.40" dur="3.9s" begin="-6.0s" repeatCount="indefinite"/></circle>
+<circle cx="332.3" cy="162.1" r="1.8" fill="#A5F3FC" opacity="0.7"><animate attributeName="opacity" values="0.28;1;0.28" dur="3.2s" begin="-3.3s" repeatCount="indefinite"/></circle>
+<circle cx="232.5" cy="172.0" r="1.1" fill="#FFFFFF" opacity="0.7"><animate attributeName="opacity" values="0.23;1;0.23" dur="5.0s" begin="-0.4s" repeatCount="indefinite"/></circle>
+<circle cx="26.2" cy="135.8" r="0.5" fill="#FFFFFF" opacity="0.7"><animate attributeName="opacity" values="0.17;1;0.17" dur="4.3s" begin="-3.7s" repeatCount="indefinite"/></circle>
+<circle cx="227.9" cy="121.5" r="1.8" fill="#A5F3FC" opacity="0.7"><animate attributeName="opacity" values="0.13;1;0.13" dur="2.1s" begin="-2.7s" repeatCount="indefinite"/></circle>
+<circle cx="85.8" cy="7.4" r="0.9" fill="#FFFFFF" opacity="0.7"><animate attributeName="opacity" values="0.19;1;0.19" dur="4.1s" begin="-5.9s" repeatCount="indefinite"/></circle>
+<circle cx="542.5" cy="38.2" r="0.9" fill="#FFFFFF" opacity="0.7"><animate attributeName="opacity" values="0.30;1;0.30" dur="4.8s" begin="-3.8s" repeatCount="indefinite"/></circle>
+<circle cx="388.8" cy="102.3" r="0.7" fill="#FFFFFF" opacity="0.7"><animate attributeName="opacity" values="0.35;1;0.35" dur="4.6s" begin="-4.5s" repeatCount="indefinite"/></circle>
+<circle cx="366.8" cy="80.6" r="1.8" fill="#FFFFFF" opacity="0.7"><animate attributeName="opacity" values="0.33;1;0.33" dur="3.6s" begin="-4.9s" repeatCount="indefinite"/></circle>
+<circle cx="479.0" cy="125.4" r="1.8" fill="#FFFFFF" opacity="0.7"><animate attributeName="opacity" values="0.11;1;0.11" dur="3.7s" begin="-1.6s" repeatCount="indefinite"/></circle>
+<circle cx="477.2" cy="94.8" r="1.1" fill="#FFFFFF" opacity="0.7"><animate attributeName="opacity" values="0.37;1;0.37" dur="2.5s" begin="-4.6s" repeatCount="indefinite"/></circle>
+<circle cx="401.9" cy="114.8" r="1.4" fill="#FFFFFF" opacity="0.7"><animate attributeName="opacity" values="0.35;1;0.35" dur="2.5s" begin="-5.5s" repeatCount="indefinite"/></circle>
+<circle cx="89.4" cy="126.0" r="1.8" fill="#A5F3FC" opacity="0.7"><animate attributeName="opacity" values="0.10;1;0.10" dur="5.4s" begin="-1.6s" repeatCount="indefinite"/></circle>
+<circle cx="589.4" cy="164.2" r="1.4" fill="#FFFFFF" opacity="0.7"><animate attributeName="opacity" values="0.14;1;0.14" dur="4.5s" begin="-0.8s" repeatCount="indefinite"/></circle>
+<circle cx="207.0" cy="168.2" r="0.5" fill="#FFFFFF" opacity="0.7"><animate attributeName="opacity" values="0.40;1;0.40" dur="4.8s" begin="-1.5s" repeatCount="indefinite"/></circle>
+<circle cx="53.4" cy="61.7" r="1.1" fill="#F5D0FE" opacity="0.7"><animate attributeName="opacity" values="0.38;1;0.38" dur="3.2s" begin="-2.5s" repeatCount="indefinite"/></circle>
+<circle cx="341.0" cy="98.1" r="1.4" fill="#FFFFFF" opacity="0.7"><animate attributeName="opacity" values="0.19;1;0.19" dur="5.8s" begin="-0.6s" repeatCount="indefinite"/></circle>
+<circle cx="361.7" cy="144.8" r="0.9" fill="#FFFFFF" opacity="0.7"><animate attributeName="opacity" values="0.33;1;0.33" dur="5.7s" begin="-2.8s" repeatCount="indefinite"/></circle>
+<circle cx="30.9" cy="58.6" r="0.5" fill="#FFFFFF" opacity="0.7"><animate attributeName="opacity" values="0.39;1;0.39" dur="5.2s" begin="-3.1s" repeatCount="indefinite"/></circle>
+<circle cx="358.0" cy="68.3" r="0.9" fill="#A5F3FC" opacity="0.7"><animate attributeName="opacity" values="0.12;1;0.12" dur="3.3s" begin="-0.7s" repeatCount="indefinite"/></circle>
+<circle cx="572.3" cy="160.4" r="1.8" fill="#FFFFFF" opacity="0.7"><animate attributeName="opacity" values="0.36;1;0.36" dur="2.6s" begin="-5.3s" repeatCount="indefinite"/></circle>
+<circle cx="422.3" cy="57.7" r="1.4" fill="#A5F3FC" opacity="0.7"><animate attributeName="opacity" values="0.40;1;0.40" dur="5.5s" begin="-1.8s" repeatCount="indefinite"/></circle>
+<circle cx="92.7" cy="153.9" r="0.9" fill="#FFFFFF" opacity="0.7"><animate attributeName="opacity" values="0.29;1;0.29" dur="5.3s" begin="-4.2s" repeatCount="indefinite"/></circle>
+<g transform="translate(520,175)"><circle r="68" fill="url(#pl)" opacity=".75"/>
+<ellipse rx="105" ry="18" fill="none" stroke="#00ADD8" stroke-opacity=".5" stroke-width="2" transform="rotate(-18)"/>
+<animateTransform attributeName="transform" type="translate" values="520 175;520 168;520 175" dur="6s" repeatCount="indefinite"/></g>
+<rect x="0" y="-60" width="590" height="60" fill="url(#sc)"><animate attributeName="y" values="-60;210" dur="4s" repeatCount="indefinite"/></rect>
+<text x="28" y="40" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="13" letter-spacing="3" fill="#22D3EE">MISIÓN 03</text>
+<circle cx="418" cy="35" r="4.5" fill="#22C55E"><animate attributeName="opacity" values="1;.2;1" dur="1.6s" repeatCount="indefinite"/></circle>
+<text x="430" y="40" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="12" letter-spacing="2" fill="#22C55E">ACTIVA</text>
+<text x="28" y="90" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="30" font-weight="800" fill="#FFFFFF">ssh</text>
+<text x="28" y="124" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="16" fill="#CBD5E1">Proyecto en Go alrededor de SSH</text>
+<text x="28" y="148" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="16" fill="#CBD5E1">y herramientas de terminal.</text>
+<circle cx="35" cy="182" r="6" fill="#00ADD8"/>
+<text x="49" y="187" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="14" fill="#CBD5E1">Go</text>
+<text x="200" y="187" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="13" letter-spacing="1" fill="#22D3EE">ABRIR MISIÓN →</text>
+</g>
+<rect x="1" y="1" width="588" height="208" rx="16" fill="none" stroke="url(#bd)" stroke-width="1.5" stroke-opacity=".8"/>
+</svg>
