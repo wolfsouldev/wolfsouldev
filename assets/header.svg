@@ -213,10 +213,10 @@
 </g></g>
 
 <g class="f1"><circle class="blink" cx="86" cy="113" r="5" fill="#22C55E"/>
-<text x="102" y="118" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="14" letter-spacing="3" fill="#22D3EE">TRANSMISIÓN ENTRANTE · MATANZAS, CUBA</text></g>
+<text x="102" y="118" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="14" letter-spacing="3" fill="#22D3EE">TRANSMISIÓN ENTRANTE · CUBA</text></g>
 <text class="f2" x="78" y="200" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="74" font-weight="800" letter-spacing="2" fill="url(#n1)">ALEJANDRO</text>
 <text class="f2" x="78" y="274" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="74" font-weight="800" letter-spacing="2" fill="url(#n2)">FAJARDO</text>
-<text class="f3" x="82" y="318" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="24" fill="#CBD5E1">Frontend &amp; Full-Stack Developer</text>
+<text class="f3" x="82" y="318" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="24" fill="#CBD5E1">Backend &amp; Full-Stack Developer</text>
 <g class="f4"><text x="82" y="360" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="16" fill="#64748B">&gt; construyendo interfaces entre las estrellas<tspan fill="#22D3EE">_<animate attributeName="fill-opacity" values="1;0" dur="1s" calcMode="discrete" repeatCount="indefinite"/></tspan></text></g>
 <text x="1160" y="384" text-anchor="end" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="12" letter-spacing="2" fill="#64748B">LAT 23.04°N · LON 81.58°W</text>
 <g stroke="#22D3EE" stroke-opacity=".55" stroke-width="2" fill="none">

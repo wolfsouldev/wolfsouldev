@@ -113,7 +113,7 @@
 <circle cx="600" cy="1010" r="830" fill="url(#earth)" stroke="#22D3EE" stroke-opacity=".7" stroke-width="1.5"/>
 <text x="600" y="78" text-anchor="middle" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="15" letter-spacing="6" fill="#22D3EE">FIN DE LA TRANSMISIÓN</text>
 <text x="600" y="122" text-anchor="middle" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="26" font-weight="700" fill="#FFFFFF">Gracias por visitar mi rincón del universo</text>
-<text x="600" y="232" text-anchor="middle" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="12" letter-spacing="3" fill="#64748B">WOLFSOULDEV · MATANZAS, CUBA · PLANETA TIERRA</text>
+<text x="600" y="232" text-anchor="middle" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="12" letter-spacing="3" fill="#64748B">WOLFSOULDEV · CUBA · PLANETA TIERRA</text>
 <g stroke="#22D3EE" stroke-opacity=".55" stroke-width="2" fill="none">
 <path d="M18,40 V18 H40"/><path d="M1160,18 H1182 V40"/>
 <path d="M18,240 V262 H40"/><path d="M1160,262 H1182 V240"/></g>
